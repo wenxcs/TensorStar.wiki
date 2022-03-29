@@ -2,12 +2,12 @@
 Graph JSON structure
 ```
 {
-  "Graph":[
+  "graph":[
     "op0": [],
     "op1": [],
     "op2": ["op0", "op1"],
   ], 
-  "Operator":
+  "operator":
   {
     "TopK_114" : {"name": "TopK_114"},
   }，
@@ -22,7 +22,7 @@ Graph JSON structure
   "operator":"TopK",
   "input": {"shape":[[1]],"dtype":[["float32"]]},
   "output": {"shape":[[1]], "dtype":[["float32"]]},
-  "Tensors" : {"input":[], "output":[]}, 
+  "tensors" : {"input":[], "output":[]}, 
   "config": 
   {
     "version":"onnx/opset9/0.1.0",
@@ -43,10 +43,10 @@ Graph JSON structure
 type_string + bit_num.  
 ```json
 {
-"Integer" : ["int4", "int8", "int16", "int32", "int64"],
-"Float" : ["float16", "half", "float32", "float64", "double"],
-"Other" : ["char8", "char", "bool8", "bool"],
-"General" : ["void32", "byte32"]
+"integer" : ["int4", "int8", "int16", "int32", "int64"],
+"float" : ["float16", "half", "float32", "float64", "double"],
+"other" : ["char8", "char", "bool8", "bool"],
+"general" : ["void32", "byte32"]
 }
 ```
 
