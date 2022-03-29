@@ -1,6 +1,6 @@
 # Graph
-ordered: `[{"name":"op1"}, {"name":"op2"}]`   
-unordered: `{op1, op2}`
+ordered: `{"stream_0": [op1, op2]}`   
+unordered: `{"stream_0":[op1], "stream_1":[op2]}`
 
 # Operator
 `{
