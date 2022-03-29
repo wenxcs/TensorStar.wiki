@@ -48,6 +48,17 @@ type_string + bit_num.
 "other" : ["char8", "char", "bool8", "bool"],
 "general" : ["void32", "byte32"]
 }
+
+{
+  "dtype": 
+  {
+    "int4" : 
+    {
+      "type" : "integer",
+      "byte" : 1
+    }
+  }
+}
 ```
 
 # Shape
