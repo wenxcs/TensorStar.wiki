@@ -1,5 +1,6 @@
 # Graph
-`{{"name":"op1"}, {"name":"op2"}}`
+ordered: `[{"name":"op1"}, {"name":"op2"}]`
+unordered: `{op1, op2}`
 
 # Operator
 `{
