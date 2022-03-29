@@ -27,11 +27,8 @@ unordered:
   },
   "kernel":
   {
-    "runtime":"",
-    "device_function":"",
-    "device_call":"",
-    "host_function":"",
-    "host_call":"",
+    "runtime": "llvm",
+    "kernel" : {"string": "", "bytes": "", "file": ""}
   }
 }
 ```
