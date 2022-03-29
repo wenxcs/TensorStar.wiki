@@ -12,5 +12,5 @@ TensorStar will not ensure kernel coverage, it only provide user with Core Graph
 
 ## Folder structure   
 (runtime(base(), llvm(), tvm(), cupy(), dxpy(), cpu(), cross())   
-graph(onnx(), subgraph(), kernel(), operator())     
+graph(onnx(), graph(), subgraph(), kernel(), operator())     
 workspace(default(cuda(), rocm(), directx())))   
