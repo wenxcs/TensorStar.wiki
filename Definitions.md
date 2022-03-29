@@ -3,9 +3,9 @@ Graph JSON structure
 ```
 {
   "Graph":[
-  {
-     "op2": ["op0", "op1"]
-  }
+    "op0": [],
+    "op1": [],
+    "op2": ["op0", "op1"],
   ], 
   "Operator":
   {
