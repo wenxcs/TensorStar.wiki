@@ -1,4 +1,5 @@
-# Graph
+# Core definitions
+## Graph
 Graph JSON structure
 ```
 {
@@ -15,7 +16,7 @@ Graph JSON structure
 }
 ```
 
-# Operator
+## Operator
 ```json
 {
   "name" : "TopK_114"
@@ -39,7 +40,7 @@ Graph JSON structure
   }
 }
 ```
-# Datatype  
+## Datatype  
 type_string + bit_num.  
 ```json
 {
@@ -61,8 +62,10 @@ type_string + bit_num.
 }
 ```
 
-# Shape
+## Shape
 use [-1, 2, 2] to say dynamic dimension.  
 use [], [0] or [0, 0, 0] to say scalar.  
 use [1], [1,2,3] to say normal shape.  
 If a tensor has shape with 0 and positive integer at same time like [0, 1, 2], it will be error.
+
+# Solutions:
