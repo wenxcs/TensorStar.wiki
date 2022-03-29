@@ -55,7 +55,7 @@ type_string + bit_num.
     "int4" : 
     {
       "type" : "integer",
-      "byte" : 1
+      "bit" : 4
     }
   }
 }
