@@ -1,7 +1,7 @@
 1. Graph
 
 2. Operator
-{
+`{
   "name" : "TopK_114"
   "operator":"TopK",
   "input": {"shape":[[1]],"dtype":[["float32"]]},
@@ -24,7 +24,12 @@
     "host_function":"",
     "host_call":"",
   }
-}.   
+}`
 
-3. Datatype: type_string + bit_num: 
-["float16" or "half", "float32", "float64" or "double", "int4", "int8", "int16", "int32", "int64", "char8" or char, "bool8" or bool]. More aggressive expression is "void32", "byte32".
+3. Datatype: type_string + bit_num
+`{
+"Integer" : ["int4", "int8", "int16", "int32", "int64"],
+"Float" : ["float16", "half", "float32", "float64", "double"],
+"Other" : ["char8", "char", "bool8", "bool"],
+"General" : ["void32", "byte32"]
+}`
