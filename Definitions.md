@@ -22,7 +22,6 @@ Graph JSON structure
   "operator":"TopK",
   "input": {"shape":[[1]],"dtype":[["float32"]]},
   "output": {"shape":[[1]], "dtype":[["float32"]]},
-  "tensors" : {"input":[], "output":[]}, 
   "config": 
   {
     "version":"onnx/opset9/0.1.0",
@@ -35,7 +34,8 @@ Graph JSON structure
   "kernel":
   {
     "runtime": "llvm",
-    "kernel" : {"string": "", "bytes": "", "file": ""}
+    "kernel" : {"string": "", "bytes": "", "file": ""},
+    "tensors" : {"input":[], "output":[]}, 
   }
 }
 ```
