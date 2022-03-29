@@ -8,6 +8,17 @@ unordered:
 {"0":["op1"], "1":["op2"]}
 ```
 
+Graph JSON structure
+```
+{
+  "Graph":[], 
+  "Operator":
+  {
+    "TopK_114" : {"name": "TopK_114"},
+  }
+}
+```
+
 # Operator
 ```json
 {
