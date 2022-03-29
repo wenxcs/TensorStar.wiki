@@ -1,17 +1,12 @@
 # Graph
-ordered: 
-```json
-{"0": ["op1", "op2"]}
-```
-unordered: 
-```json
-{"0":["op1"], "1":["op2"]}
-```
-
 Graph JSON structure
 ```
 {
-  "Graph":[], 
+  "Graph":[
+  {
+     "op2": ["op0", "op1"]
+  }
+  ], 
   "Operator":
   {
     "TopK_114" : {"name": "TopK_114"},
