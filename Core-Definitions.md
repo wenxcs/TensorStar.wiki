@@ -28,7 +28,7 @@ unordered: `{"stream_0":[op1], "stream_1":[op2]}`
   }
 }`
 
-# Datatype: 
+# Datatype  
 type_string + bit_num.  
 `{
 "Integer" : ["int4", "int8", "int16", "int32", "int64"],
