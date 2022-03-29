@@ -1,8 +1,7 @@
-1. Graph
+1. Graph:
+`{{"name":"op1"}, {"name":"op2"}}`
 
-{{"name":"op1"}, {"name":"op2"}}
-
-2. Operator
+2. Operator:
 `{
   "name" : "TopK_114"
   "operator":"TopK",
