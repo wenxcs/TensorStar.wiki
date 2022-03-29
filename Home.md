@@ -9,3 +9,8 @@ TensorStar will not ensure kernel coverage, it only provide user with Core Graph
 [2] Flexiable JSON format of core data structure   
 [3] Several intergrated runtime: TVM, TensorRT, CUPY, DXPY   
 [4] Distributed tensor acceleration support   
+
+## Folder structure   
+(runtime(tvm(), cupy(), dxpy(), cpu(), cross_runtime())   
+graph(onnx(), subgraph(), kernel(), operator())     
+workspace(default(cuda(), rocm(), directx())))   
