@@ -22,8 +22,8 @@ unordered:
     "k" : 1,
     "sort" : 1,
     "axis" : 0,
-    "bytes_example_0": {"bytes": "0AFC8901"},
-    "bytes_example_1": {"file" : "./weight_0.bin", "offset" : 0, "length" : 256},
+    "bytes_example_0": {"bytes": "0AFC8901", "dtype": "float16"},
+    "bytes_example_1": {"file" : "./weight_0.bin", "offset" : 0, "length" : 256, "dtype": "float16"},
   },
   "kernel":
   {
