@@ -1,7 +1,7 @@
-1. Graph:
+# Graph
 `{{"name":"op1"}, {"name":"op2"}}`
 
-2. Operator:
+# Operator
 `{
   "name" : "TopK_114"
   "operator":"TopK",
@@ -27,7 +27,8 @@
   }
 }`
 
-3. Datatype: type_string + bit_num
+# Datatype: 
+type_string + bit_num.  
 `{
 "Integer" : ["int4", "int8", "int16", "int32", "int64"],
 "Float" : ["float16", "half", "float32", "float64", "double"],
@@ -35,7 +36,7 @@
 "General" : ["void32", "byte32"]
 }`
 
-4. Shape:   
+# Shape
 use [-1, 2, 2] to say dynamic dimension.  
 use [], [0] or [0, 0, 0] to say scalar.  
 use [1], [1,2,3] to say normal shape.  
