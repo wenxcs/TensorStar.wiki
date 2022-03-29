@@ -1,11 +1,11 @@
 # Graph
 ordered: 
 ```json
-{"stream_0": ["op1", "op2"]}
+{"0": ["op1", "op2"]}
 ```
 unordered: 
 ```json
-{"stream_0":["op1"], "stream_1":["op2"]}
+{"0":["op1"], "1":["op2"]}
 ```
 
 # Operator
