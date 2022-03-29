@@ -10,7 +10,8 @@ Graph JSON structure
   "Operator":
   {
     "TopK_114" : {"name": "TopK_114"},
-  }
+  }，
+  "version" : "v0.0.1+draft"
 }
 ```
 
