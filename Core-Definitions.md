@@ -1,9 +1,16 @@
 # Graph
-ordered: `{"stream_0": [op1, op2]}`   
-unordered: `{"stream_0":[op1], "stream_1":[op2]}`
+ordered: 
+```json
+{"stream_0": ["op1", "op2"]}
+```
+unordered: 
+```json
+{"stream_0":["op1"], "stream_1":["op2"]}
+```
 
 # Operator
-`{
+```json
+{
   "name" : "TopK_114"
   "operator":"TopK",
   "input": {"shape":[[1]],"dtype":[["float32"]]},
@@ -26,16 +33,18 @@ unordered: `{"stream_0":[op1], "stream_1":[op2]}`
     "host_function":"",
     "host_call":"",
   }
-}`
-
+}
+```
 # Datatype  
 type_string + bit_num.  
-`{
+```json
+{
 "Integer" : ["int4", "int8", "int16", "int32", "int64"],
 "Float" : ["float16", "half", "float32", "float64", "double"],
 "Other" : ["char8", "char", "bool8", "bool"],
 "General" : ["void32", "byte32"]
-}`
+}
+```
 
 # Shape
 use [-1, 2, 2] to say dynamic dimension.  
