@@ -69,4 +69,8 @@ use [1], [1,2,3] to say normal shape.
 If a tensor has shape with 0 and positive integer at same time like [0, 1, 2], it will be error.
 
 # Solutions
-## Controflow
+## Extension
+Kernel will be executed by target "runtime".  
+## Control-flow  
+Control-flow could be implemented by using python code/or using graph alter interface: dynamically change what would be executed next.
+Maybe there will be a "python" runtime.
