@@ -74,3 +74,4 @@ Kernel will be executed by target "runtime".
 ## Control-flow  
 Control-flow could be implemented by using python code/or using graph alter interface: dynamically change what would be executed next.
 Maybe there will be a "python" runtime.
+## Dynamic Execution
