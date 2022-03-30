@@ -1,5 +1,11 @@
-1. Communication: Horovod/NCCL/CrossRuntime
-2. Kernel Runtime: Python(PyTorch), Cupy(cuda, rocm), Dxpy, TVM, LLVM
-3. Graph JIT runtime?
-   A. Default: Python + JSON
-   B. LLVM: Native calls
+# Communication
+Horovod/NCCL/CrossRuntime  
+# Kernel Runtime
+## python(PyTorch)
+## Cupy(cuda, rocm)
+## Dxpy
+## TVM
+## LLVM
+# Graph JIT runtime?
+## Default: Python + JSON
+## LLVM: Native calls
