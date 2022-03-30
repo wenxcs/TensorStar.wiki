@@ -6,6 +6,7 @@ Horovod/NCCL/CrossRuntime
 ## Dxpy
 ## TVM
 ## LLVM
+## ORT
 # Graph JIT runtime?
 ## Default: Python + JSON
 ## LLVM: Native calls
