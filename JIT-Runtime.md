@@ -1,12 +1,9 @@
-# Communication
-Horovod/NCCL/CrossRuntime  
-# Kernel Runtime
-## python(PyTorch)
-## Cupy(cuda, rocm)
-## Dxpy
-## TVM
-## LLVM
-## ORT
-# Graph JIT runtime?
-## Default: Python + JSON
-## LLVM: Native calls
+# Whole Graph Runtime
+## Python JIT
+## LLVM Codegen
+## LLVM JIT
+
+# Operator/Node Runtime
+## Baremetal runtime: Cupy, Dxpy
+## Compiler runtime: NVRTC, LLVM
+## Framework runtime: Pytorch, ONNX Runtime, DirectML
