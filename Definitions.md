@@ -1,4 +1,9 @@
 # Core definitions
+
+Core definitions should be equivilent to ONNX but will modified for execution, such as:
+1. Tensor attribute will be extracted as standalone node
+2. Padding attribute will be extracted as standalone node
+
 ## Graph
 Graph JSON structure
 ```
